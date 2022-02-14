@@ -1,2 +1,2 @@
 Схема проекта test guru
-![](test-g/images/testguruchema.png)
+![](https://github.com/penicilllia/test-g/tree/taskfive/images/testguruchema.png)
